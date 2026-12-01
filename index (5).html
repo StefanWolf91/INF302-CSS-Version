@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FloodReady Yeronga</title>
+  <link rel="stylesheet" href="style.css">   <!-- the design -->
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header>
+    <div class="logo">🌊</div>
+    <h1>FloodReady Yeronga</h1>
+    <p>Live water levels and flood alerts for Yeronga, Brisbane</p>
+  </header>
+
+  <main>
+
+    <!-- ============ OVERALL STATUS ============ -->
+    <div id="overall" class="overall unknown">Loading live water levels…</div>
+    <p class="updated">Last updated: <span id="updated">–</span> · refreshes every 10 minutes</p>
+
+    <!-- ============ WATER LEVELS (5 locations) ============ -->
+    <section class="card">
+      <h2>Water levels near Yeronga</h2>
+      <!-- script.js fills this with one box per location -->
+      <div class="locations" id="locations"></div>
+
+      <!-- Colour key -->
+      <div class="legend">
+        <span><i class="dot normal"></i>Normal</span>
+        <span><i class="dot minor"></i>Minor</span>
+        <span><i class="dot moderate"></i>Moderate</span>
+        <span><i class="dot major"></i>Major</span>
+      </div>
+    </section>
+
+    <!-- ============ LIVE MAP ============ -->
+    <section class="card">
+      <h2>Live rain radar – Yeronga area</h2>
+      <!-- Windy.com live radar, centred on Yeronga (lat -27.515, lon 153.017) -->
+      <iframe class="map"
+        src="https://embed.windy.com/embed2.html?lat=-27.515&lon=153.017&detailLat=-27.515&detailLon=153.017&zoom=11&level=surface&overlay=radar&product=radar&menu=&message=true&marker=true&calendar=now&type=map&location=coordinates&metricWind=km%2Fh&metricTemp=%C2%B0C"
+        title="Live rain radar map of Yeronga">
+      </iframe>
+      <p class="note">Rain moving towards Yeronga can push creek levels up within hours.</p>
+    </section>
+
+    <!-- ============ COMING SOON ============ -->
+    <section class="card coming-soon">
+      <h2>📧 Email alerts – coming soon</h2>
+      <p>Residents will be able to sign up to get an email when water levels become dangerous.</p>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    Water level data: Brisbane City Council Open Data (CC BY 4.0) ·
+    Flood levels: Bureau of Meteorology ·
+    Map: Windy.com<br>
+    In an emergency call 000. For flood help call the SES on 132 500.
+  </footer>
+
+  <script src="script.js"></script>   <!-- how it works -->
+</body>
+</html>
