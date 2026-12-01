@@ -15,7 +15,7 @@
 // Live readings from every Council gauge, newest first. Updated every 10 minutes.
 const LIVE_DATA_URL =
   "https://data.brisbane.qld.gov.au/api/explore/v2.1/catalog/datasets/" +
-  "telemetry-sensors-rainfall-and-stream-heights/records?order_by=measured%20desc&limit=20";
+  "telemetry-sensors-rainfall-and-stream-heights/records?order_by=measured%20desc&limit=100";
 
 // Council's list of all its gauges (names, IDs, BOM station numbers).
 const SENSOR_LIST_URL =
