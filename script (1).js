@@ -33,15 +33,15 @@ const REFRESH_MINUTES = 10;
 //   minor / moderate / major = official flood levels in metres (from BOM's
 //                Queensland flood warning service document). null = not published yet.
 const LOCATIONS = [
-  { name: "Brisbane River at St Lucia",  area: "Yeronga, Fairfield, St Lucia",     bomStation: "540683", sensorId: "",
+  { name: "Brisbane River at St Lucia",  area: "Yeronga, Fairfield, St Lucia",     bomStation: "540683", sensorId: "E1856",
     minor: null, moderate: null, major: null },
   { name: "Oxley Creek mouth",           area: "Graceville, Tennyson, Corinda",    bomStation: "540274", sensorId: "e1588",
     minor: 2.5,  moderate: 3.5,  major: 5.5 },
-  { name: "Oxley Creek at Corinda High", area: "Corinda, Sherwood",                bomStation: "540071", sensorId: "",
+  { name: "Oxley Creek at Corinda High", area: "Corinda, Sherwood",                bomStation: "540071", sensorId: "E2023",
     minor: 3.5,  moderate: 4.5,  major: 6.1 },
-  { name: "Rocky Waterholes, Muriel Ave", area: "Moorooka, Rocklea, Salisbury",    bomStation: "540433", sensorId: "",
+  { name: "Rocky Waterholes, Muriel Ave", area: "Moorooka, Rocklea, Salisbury",    bomStation: "540433", sensorId: "E1849",
     minor: 4.2,  moderate: 6.3,  major: 7.8 },
-  { name: "Norman Creek, Ekibin Park South", area: "Annerley, Greenslopes, Tarragindi", bomStation: "540822", sensorId: "",
+  { name: "Norman Creek, Ekibin Park South", area: "Annerley, Greenslopes, Tarragindi", bomStation: "540822", sensorId: "E1892",
     minor: 9.6,  moderate: 10.2, major: 10.6 }
 ];
 
