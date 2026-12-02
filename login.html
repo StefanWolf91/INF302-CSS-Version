@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloodReady – Log in</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<header class="mast"><strong>FloodReady / Yeronga</strong><a href="index.html">Back to home</a></header>
+<main class="wrap"><div class="card">
+<div class="tools" role="group" aria-label="Accessibility controls"><button type="button" class="secondary" id="larger" aria-pressed="false">Larger text</button><button type="button" class="secondary" id="contrast" aria-pressed="false">High contrast</button></div>
+<h1>Log in</h1>
+<p id="status" class="msg" role="status" hidden></p>
+
+<form id="login-form">
+<label for="email">Email address</label><input id="email" type="email" required autocomplete="email">
+<label for="password">Password</label>
+<div class="password-row"><input id="password" type="password" required autocomplete="current-password"><button type="button" class="secondary" id="toggle" aria-controls="password" aria-pressed="false">Show</button></div>
+<p id="error" class="msg error" role="alert" hidden></p>
+<div class="actions"><button type="submit" id="login-btn">Log in</button></div>
+<p class="links"><a href="#" id="forgot">Forgot your password?</a></p>
+<p class="links">New here? <a href="registration.html">Create an account</a></p>
+</form>
+</div></main>
+<footer class="footer-note">FloodReady Yeronga · University prototype · In a life-threatening emergency call 000.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="supabase-config.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+$('larger').addEventListener('click',()=>{const on=$('larger').getAttribute('aria-pressed')!=='true';$('larger').setAttribute('aria-pressed',String(on));document.documentElement.style.fontSize=on?'22px':'18px'});
+$('contrast').addEventListener('click',()=>{const on=document.body.classList.toggle('contrast');$('contrast').setAttribute('aria-pressed',String(on))});
+$('toggle').addEventListener('click',()=>{const p=$('password'),on=p.type==='password';p.type=on?'text':'password';$('toggle').textContent=on?'Hide':'Show';$('toggle').setAttribute('aria-pressed',String(on))});
+
+function showError(t){$('error').textContent=t;$('error').hidden=false}
+function showStatus(t){$('status').textContent=t;$('status').hidden=false}
+
+// Already logged in? Go straight to the account page.
+sb.auth.getSession().then(({data})=>{if(data.session)location.href='account.html'});
+
+$('login-form').addEventListener('submit',async e=>{
+  e.preventDefault();$('error').hidden=true;
+  const btn=$('login-btn');btn.disabled=true;btn.textContent='Logging in…';
+  const {error}=await sb.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});
+  btn.disabled=false;btn.textContent='Log in';
+  if(error){
+    showError(/confirm/i.test(error.message)?'Please confirm your email first. Check your inbox for the confirmation link.':'Email or password is incorrect.');
+    return;
+  }
+  location.href='account.html';
+});
+
+$('forgot').addEventListener('click',async e=>{
+  e.preventDefault();$('error').hidden=true;
+  const email=$('email').value.trim();
+  if(!email){showError('Enter your email address above, then select "Forgot your password?" again.');$('email').focus();return}
+  const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:location.origin+'/reset-password.html'});
+  if(error){showError(error.message);return}
+  showStatus('If an account exists for that email, we have sent a link to reset your password.');
+});
+</script>
+</body>
+</html>

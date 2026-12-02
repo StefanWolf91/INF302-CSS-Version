@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloodReady – Registration</title>
+<style>*{box-sizing:border-box}:root{font-size:18px;color-scheme:light}body{margin:0;background:#f5f4ef;color:#172d32;font:1rem/1.55 system-ui,sans-serif}a{color:#18594b}button,input,select{font:inherit}button,a,input,select,summary{touch-action:manipulation}button{cursor:pointer;border:1px solid #17483f;border-radius:8px;background:#17483f;color:white;padding:12px 20px;font-weight:650;min-height:48px}button.secondary{background:transparent;color:#17483f}button:hover{filter:brightness(.9)}button:disabled{opacity:.6;cursor:wait}:focus-visible,legend:focus{outline:3px solid #ae5d14;outline-offset:4px}[hidden]{display:none!important}.mast{display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,5vw,80px);border-bottom:1px solid #cbd4ce;background:#fff}.mast strong{letter-spacing:-.04em;font-size:1.25rem}.shell{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(0,1.15fr);max-width:1500px;margin:auto;min-height:85vh}.intro{background:radial-gradient(ellipse at 90% 100%,#315e52,transparent 60%),linear-gradient(145deg,#0b1821,#143a37);color:white;padding:clamp(30px,5vw,80px);display:flex;flex-direction:column;gap:20px}.eyebrow,.scene{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:#c8ded0}.intro h2{font-family:Georgia,serif;font-size:clamp(2.7rem,5.6vw,5.4rem);line-height:1.02;font-weight:400;letter-spacing:-.055em;margin:10px 0}.scene-copy{max-width:32ch;color:#e1ebe5}.tiles{margin-top:auto;display:grid;gap:0}.feature{padding:15px 0;border-top:1px solid #ffffff55}.feature p{margin:4px 0;color:#d6e5df;font-size:.9rem}.feature span{display:none}.intro small{color:#d6e5df}.art,.wave{display:none}main{padding:clamp(24px,5vw,80px);background:#fff}.brand{display:none}.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.tools button{font-size:.82rem;padding:8px 12px;min-height:44px}.notice{padding:12px 14px;background:#f1f4f0;border-left:3px solid #17483f;font-size:.85rem}.error{padding:12px 14px;background:#fdecea;border-left:3px solid #b3261e;color:#5c1410;font-size:.9rem;margin-top:16px}h2{font-size:clamp(1.8rem,3vw,2.8rem);line-height:1.1;letter-spacing:-.045em;margin:28px 0 16px}#stages{display:flex;list-style:none;padding:0;gap:12px}#stages li{flex:1;border-bottom:2px solid #cbd4ce;padding:10px 0;font-size:.85rem;display:flex;gap:7px;align-items:center}#stages li[aria-current=step]{border-color:#17483f;font-weight:750}#stages li.done{border-color:#17483f}.number{font-variant-numeric:tabular-nums;color:#17483f;font-weight:750}#progress{font-size:.8rem;color:#52635e}fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-size:1.25rem;font-weight:750;margin-bottom:12px}label{display:block;font-weight:650;margin-top:14px}input:not([type=checkbox]),select{width:100%;min-height:52px;border:1px solid #758881;background:#fafbf9;border-radius:7px;padding:12px;color:inherit}input[type=checkbox]{width:23px;height:23px;accent-color:#17483f;flex-shrink:0}label:has(input[type=checkbox]){display:flex;align-items:flex-start;gap:10px;border:1px solid #b7c6bf;padding:12px;border-radius:8px;cursor:pointer}label:has(input[type=checkbox]:checked){background:#e8f2eb;border-color:#17483f}.password-row{display:flex;gap:8px}.password-row input{min-width:0;flex:1}small{font-size:.85rem}#password-state{display:block;color:#52635e}.support-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.support-grid label{margin:0}.support-grid small{display:block;font-weight:400}.actions{display:flex;gap:12px;justify-content:space-between;margin-top:24px;padding-top:20px;border-top:1px solid #d5ded7}.actions .next,.actions button[type=submit]{margin-left:auto}.help{margin-top:20px}.help summary{cursor:pointer;font-weight:650}.footer-note{text-align:center;padding:14px;font-size:.8rem}.step:not([hidden]){animation:reveal .25s ease-out}@keyframes reveal{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}body.still *{animation:none!important}@media(prefers-reduced-motion:reduce){*{animation:none!important}}body.contrast,body.contrast main,body.contrast .intro,body.contrast .mast,body.contrast .notice,body.contrast .error,body.contrast input,body.contrast label{background:black!important;color:white!important;border-color:white}body.contrast a,body.contrast small,body.contrast .scene,body.contrast .number,body.contrast #progress,body.contrast #password-state{color:white}body.contrast button{background:white;color:black}body.contrast :focus-visible{outline-color:yellow}@media(max-width:850px){.shell{display:block}.intro{padding:28px}.intro h2{font-size:2.6rem}.tiles{display:none}main{padding:24px}}@media(max-width:520px){.support-grid{grid-template-columns:1fr}.mast{flex-wrap:wrap}#stages{gap:6px}.password-row{flex-wrap:wrap}.password-row input{flex-basis:65%}}.hero{position:relative;overflow:hidden;background:var(--scene-bg,#0b1821);color:white;min-height:72vh;padding:clamp(30px,7vw,110px);display:flex;flex-direction:column;justify-content:center;isolation:isolate}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at var(--glow,78%) 70%,#7eaa9538,transparent 55%)}.hero h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(3rem,9vw,8rem);line-height:.98;letter-spacing:-.065em;max-width:12ch;margin:20px 0}.hero p{max-width:45ch;color:#e4eee8}.hero a{align-self:flex-start;background:#f5f4ef;color:#173b34;padding:15px 24px;border-radius:40px;text-decoration:none;font-weight:700}.hero-meta{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase}.hero-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:35px;border-top:1px solid #ffffff66;padding-top:15px}.scroll-meter{position:fixed;top:0;left:0;right:0;height:4px;z-index:10;background:#b5d8bc;transform:scaleX(var(--scroll,0));transform-origin:left;pointer-events:none}.intro{background:var(--scene-bg,#0b1821)}.shell{scroll-margin-top:15px}input:not([type=checkbox]),button,label:has(input[type=checkbox]){transition:background-color .2s,border-color .2s,box-shadow .2s}input:not([type=checkbox]):focus{border-color:#17483f;box-shadow:0 0 0 4px #17483f18}button:hover{box-shadow:0 4px 12px #123e3820}.actions .next::after{content:"  →"}.actions .back::before{content:"←  "}.hero h2{animation:reveal .65s ease-out}.hero a:hover{background:#d7eadd}.skip{position:absolute;left:12px;top:8px;transform:translateY(-150%);z-index:20;background:white;padding:12px}.skip:focus{transform:none}body.contrast .hero{background:black!important;color:white}body.contrast .hero p{color:white}body.still .hero,body.still .intro{background:#0b1821}body.still *{transition:none!important}@media(prefers-reduced-motion:reduce){*{transition:none!important}.hero,.intro{background:#0b1821}}@media(max-width:600px){.hero{min-height:55vh}.hero-bottom{flex-wrap:wrap}}.shell{min-height:calc(100vh - 75px)}.intro,main{padding:clamp(20px,3vw,46px)}.intro{gap:12px}.intro h2{font-size:clamp(2.5rem,4.8vw,4.5rem)}.feature{padding:10px 0}.tools{margin-bottom:8px}.notice{margin:8px 0}main h2{margin:16px 0 8px}#stages{margin:8px 0}#progress{margin:8px 0}label{margin-top:10px}input:not([type=checkbox]){min-height:48px;padding:9px 12px}.actions{margin-top:16px;padding-top:12px}.help{margin-top:12px}.intro{background:radial-gradient(ellipse at var(--glow,78%) 70%,#7eaa9538,transparent 55%),var(--scene-bg,#0b1821)}@media(max-width:850px){.intro h2{font-size:2.2rem}.intro,main{padding:20px}}body.still .intro{background:#0b1821}body.contrast .intro{background:black!important}#address-options{display:grid;gap:6px;margin-top:8px}#address-options button{text-align:left;background:transparent;color:inherit;border:1px solid #758881}#address-options:empty{display:none}</style>
+</head>
+<body><a class="skip" href="#registration-start">Skip to registration</a><div class="scroll-meter" aria-hidden="true"></div><header class="mast"><strong>FloodReady / Yeronga</strong><span><a href="login.html">Log in</a> · <a href="index.html">Back to home</a></span></header><div class="shell" id="registration-start"><aside class="intro"><div class="eyebrow">FLOODREADY / YERONGA</div><div class="scene" id="scene-index">01 / Your account</div><h2 id="scene-title">Be prepared.<br>Stay informed.</h2><p class="scene-copy" id="scene-copy">A more accessible way to prepare for flooding in your community.</p><div class="tiles"><div class="feature"><strong>Local information</strong><p>Prepare using location-specific information.</p></div><div class="feature"><strong>Your preferences</strong><p>Choose alerts and support that suit your needs.</p></div><div class="feature"><strong>Inclusive by design</strong><p>Adjust text size and contrast at any stage.</p></div></div><small>University project · Not an emergency service</small></aside><main>
+<div class="tools" role="group" aria-label="Accessibility controls"><button type="button" class="secondary" id="larger" aria-pressed="false">Larger text</button><button type="button" class="secondary" id="contrast" aria-pressed="false">High contrast</button><button type="button" class="secondary" id="motion" aria-pressed="false">Reduce motion</button></div>
+<p class="notice">University prototype. Please use fictional details and a test password. Your details are stored in a test database for this project only.</p>
+<h2>Create your account</h2><ol id="stages" aria-label="Registration stages"><li aria-current="step"><span class="number">01</span>Account</li><li><span class="number">02</span>Contact</li><li><span class="number">03</span>Support</li></ol><p id="progress" aria-live="polite">Step 1 of 3</p>
+<form id="registration" autocomplete="off">
+<fieldset class="step"><legend tabindex="-1">Account details</legend>
+<label for="name">Full name (required)</label><input id="name" required maxlength="120">
+<label for="email">Email address (required)</label><input id="email" type="email" required autocomplete="email">
+<label for="password">Password (required)</label><div class="password-row"><input id="password" type="password" minlength="8" required autocomplete="new-password" aria-describedby="password-help password-state"><button type="button" class="secondary" id="toggle-password" aria-controls="password" aria-pressed="false">Show</button></div><small id="password-help">Use at least 8 characters. Do not use your real password in this demo.</small><small id="password-state" aria-live="polite">Password needs at least 8 characters.</small>
+<label><input id="agree" type="checkbox" required> I understand this is a university prototype and I agree to my details being stored in a test database.</label>
+<div class="actions"><button type="button" class="next">Continue</button></div></fieldset>
+<fieldset class="step" hidden disabled><legend tabindex="-1">Contact details</legend>
+<label for="address">Residential address (required)</label><input id="address" required maxlength="250" autocomplete="off" aria-describedby="address-status"><small id="address-status" role="status">Enter a test street name to find Council property records in Yeronga.</small><div id="address-options" aria-label="Matching addresses"></div>
+<label for="phone">Mobile phone (optional)</label><input id="phone" type="tel" maxlength="30">
+<label>Notification preferences</label><label><input id="email-alert" type="checkbox" checked> Email alerts</label><label><input id="sms-alert" type="checkbox"> SMS alerts (requires a mobile number)</label>
+<div class="actions"><button type="button" class="secondary back">Back</button><button type="button" class="next">Continue</button></div></fieldset>
+<fieldset class="step" hidden disabled><legend tabindex="-1">Evacuation assistance</legend>
+<p>Tell us what support would help you during an evacuation. All questions on this step are optional. You do not need to disclose a diagnosis.</p>
+<fieldset class="support"><legend>Support preferences (select any)</legend><div class="support-grid">
+<label><input type="checkbox" name="support" value="mobility"> <span>Mobility or wheelchair assistance<small>Step-free access or mobility support</small></span></label>
+<label><input type="checkbox" name="support" value="vision"> <span>Assistance with visual information<small>Audio or accessible text</small></span></label>
+<label><input type="checkbox" name="support" value="hearing"> <span>Visual or text-based alerts for hearing needs<small>Written notification preferences</small></span></label>
+<label><input type="checkbox" name="support" value="communication"> <span>Communication or easy-read information<small>Clear, simple instructions</small></span></label>
+<label><input type="checkbox" name="support" value="transport"> <span>Accessible evacuation transport<small>Transport accessibility needs</small></span></label>
+<label><input type="checkbox" name="support" value="carer"> <span>Support from a carer or support person<small>Include your support network</small></span></label></div>
+</fieldset>
+<p class="notice">These preferences do not request or guarantee rescue or transport. In an emergency, follow official advice; call 000 if life is in danger.</p>
+<label for="contact">Emergency contact name (optional)</label><input id="contact" maxlength="120">
+<label for="contact-phone">Emergency contact phone (optional)</label><input id="contact-phone" type="tel" maxlength="30">
+<label><input id="consent" type="checkbox"> My emergency contact agrees to receive notifications.</label>
+<p id="form-error" class="error" role="alert" hidden></p>
+<div class="actions"><button type="button" class="secondary back">Back</button><button type="submit">Create account</button></div></fieldset>
+</form>
+<section id="finished" hidden><h2 tabindex="-1">Check your email</h2><p>We have sent a confirmation link to <strong id="sent-to"></strong>. Open it to confirm your account, then <a href="login.html">log in</a>.</p><p>If you do not see it, check your spam folder.</p><button id="restart" class="secondary">Register another test account</button></section>
+<details class="help"><summary>Need help with registration?</summary><p>Use Larger text or High contrast at any stage. You can go back without losing your entries. Support preferences are optional. Your details are saved only when you select Create account on the last step.</p></details><p>Already registered? <a href="login.html">Log in</a>. <a href="index.html">Return to FloodReady home</a></p>
+</main></div><footer class="footer-note">FloodReady Yeronga · University prototype · In a life-threatening emergency call 000.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="supabase-config.js"></script>
+<script>
+const form=document.getElementById('registration'),steps=[...document.querySelectorAll('.step')],progress=document.getElementById('progress');let current=0;
+const byId=id=>document.getElementById(id);
+byId('larger').addEventListener('click',()=>{const on=byId('larger').getAttribute('aria-pressed')!=='true';byId('larger').setAttribute('aria-pressed',String(on));document.documentElement.style.fontSize=on?'22px':'18px';});
+byId('contrast').addEventListener('click',()=>{const on=document.body.classList.toggle('contrast');byId('contrast').setAttribute('aria-pressed',String(on));});
+byId('toggle-password').addEventListener('click',()=>{const b=byId('toggle-password'),p=byId('password'),on=p.type==='password';p.type=on?'text':'password';b.textContent=on?'Hide':'Show';b.setAttribute('aria-pressed',String(on));});
+byId('password').addEventListener('input',()=>{byId('password-state').textContent=byId('password').value.length>=8?'Minimum length met.':'Password needs at least 8 characters.';});
+byId('motion').addEventListener('click',()=>{const on=document.body.classList.toggle('still');byId('motion').setAttribute('aria-pressed',String(on));});
+const scenes=[['01 / Your account','Be prepared. Stay informed.','A more accessible way to prepare for flooding in your community.'],['02 / Your location','Closer to home.','Choose how you would like to receive local information.'],['03 / Your support','Prepared together.','Tell us what would make information and evacuation guidance more accessible.']];
+function show(n){const scene=scenes[n];byId('scene-index').textContent=scene[0];byId('scene-title').textContent=scene[1];byId('scene-copy').textContent=scene[2];current=n;steps.forEach((s,i)=>{s.hidden=i!==n;s.disabled=i!==n});progress.textContent='Step '+(n+1)+' of 3';document.querySelectorAll('#stages li').forEach((item,i)=>{item.classList.toggle('done',i<n);item.querySelector('.number').textContent=i<n?'✓':String(i+1).padStart(2,'0');if(i===n)item.setAttribute('aria-current','step');else item.removeAttribute('aria-current')});steps[n].querySelector('legend').focus();}
+function valid(){byId('phone').setCustomValidity(byId('sms-alert').checked&&!byId('phone').value.trim()?'Enter a mobile number to receive SMS alerts.':'');const hasContact=!!(byId('contact').value.trim()||byId('contact-phone').value.trim()||byId('consent').checked);byId('contact').setCustomValidity(hasContact&&!byId('contact').value.trim()?'Enter your emergency contact name.':'');byId('contact-phone').setCustomValidity(hasContact&&!byId('contact-phone').value.trim()?'Enter your emergency contact phone number.':'');byId('consent').setCustomValidity(hasContact&&!byId('consent').checked?'Confirm your emergency contact agrees, or remove their details.':'');return form.reportValidity();}
+document.querySelectorAll('.next').forEach(b=>b.addEventListener('click',()=>{if(valid())show(current+1)}));document.querySelectorAll('.back').forEach(b=>b.addEventListener('click',()=>show(current-1)));
+form.addEventListener('input',e=>e.target.setCustomValidity?.(''));
+
+/* Pull the property ID and coordinates out of a Council record. The exact field names
+   are checked defensively; see the console log when you select an address. */
+function propertyDetails(p){
+  if(!p)return{id:null,lat:null,lng:null};
+  const id=p.property_pid??p.pid??p.property_id??p.propertyid??p.objectid??p.id??null;
+  const gp=p.geo_point_2d??p.geo_point??null;
+  let lat=gp?.lat??p.latitude??p.lat??null,lng=gp?.lon??gp?.lng??p.longitude??p.lon??p.lng??null;
+  return{id:id==null?null:String(id),lat:lat==null?null:Number(lat),lng:lng==null?null:Number(lng)};
+}
+
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const err=byId('form-error');err.hidden=true;
+  if(current!==2||!valid())return;
+  const btn=form.querySelector('button[type=submit]');
+  btn.disabled=true;btn.textContent='Creating account…';
+  const email=byId('email').value.trim();
+  const prop=propertyDetails(selectedProperty);
+  try{
+    const {data,error}=await sb.auth.signUp({
+      email,
+      password:byId('password').value,
+      options:{
+        emailRedirectTo:location.origin+'/login.html',
+        data:{
+          full_name:byId('name').value.trim(),
+          address:byId('address').value.trim(),
+          council_property_id:prop.id,
+          latitude:prop.lat,
+          longitude:prop.lng,
+          phone:byId('phone').value.trim()||null,
+          email_alerts:byId('email-alert').checked,
+          sms_alerts:byId('sms-alert').checked,
+          support_needs:[...document.querySelectorAll('input[name=support]:checked')].map(c=>c.value),
+          emergency_contact_name:byId('contact').value.trim()||null,
+          emergency_contact_phone:byId('contact-phone').value.trim()||null,
+          emergency_contact_consent:byId('consent').checked
+        }
+      }
+    });
+    if(error)throw error;
+    // With email confirmation on, an already-registered email returns a user with no identities.
+    if(data?.user&&Array.isArray(data.user.identities)&&data.user.identities.length===0){
+      throw new Error('That email is already registered. Try logging in instead.');
+    }
+    byId('sent-to').textContent=email;
+    form.reset();
+    byId('password').type='password';byId('toggle-password').textContent='Show';byId('toggle-password').setAttribute('aria-pressed','false');byId('password-state').textContent='Password needs at least 8 characters.';
+    form.hidden=true;progress.hidden=true;byId('finished').hidden=false;byId('finished').querySelector('h2').focus();
+  }catch(ex){
+    err.textContent=ex.message||'Something went wrong. Please try again.';err.hidden=false;
+  }finally{
+    btn.disabled=false;btn.textContent='Create account';
+  }
+});
+byId('restart').addEventListener('click',()=>{byId('finished').hidden=true;form.hidden=false;progress.hidden=false;show(0)});
+
+let scheduled=false;function paintScroll(){scheduled=false;const max=Math.max(1,document.documentElement.scrollHeight-innerHeight),p=Math.max(0,Math.min(1,scrollY/max)),t=Math.min(1,scrollY/Math.min(350,max));const rgb=[11,24,33].map((v,i)=>Math.round(v+([25,76,65][i]-v)*t));document.documentElement.style.setProperty('--scroll',p);const still=document.body.classList.contains('still')||matchMedia('(prefers-reduced-motion: reduce)').matches;document.documentElement.style.setProperty('--scene-bg',still?'#0b1821':'rgb('+rgb.join(',')+')');document.documentElement.style.setProperty('--glow',(78-30*t)+'%');}function queuePaint(){if(!scheduled){scheduled=true;requestAnimationFrame(paintScroll)}}addEventListener('scroll',queuePaint,{passive:true});addEventListener('resize',queuePaint);byId('motion').addEventListener('click',queuePaint);paintScroll();
+const addressInput=byId('address'),addressOptions=byId('address-options'),addressStatus=byId('address-status');let addressTimer,addressRequest,selectedProperty=null;
+addressInput.addEventListener('input',()=>{clearTimeout(addressTimer);addressRequest?.abort();selectedProperty=null;addressOptions.replaceChildren();const q=addressInput.value.trim().toUpperCase();if(q.length<3){addressStatus.textContent='Enter at least three characters.';return}addressTimer=setTimeout(async()=>{const controller=new AbortController();addressRequest=controller;addressStatus.textContent='Searching Council records…';try{const tokens=q.match(/[A-Z0-9]+/g)||[];const street=tokens.filter(t=>/[A-Z]/.test(t)).join(' ');const number=tokens.find(t=>/^\d+$/.test(t));if(!street){addressStatus.textContent='Include a street name.';return}const params=new URLSearchParams({limit:'12',where:'suburb = "YERONGA" AND street_name LIKE "'+street+'%"'+(number?' AND house_number = "'+number+'"':'')});const response=await fetch('https://data.brisbane.qld.gov.au/api/explore/v2.1/catalog/datasets/property-address-locations/records?'+params,{signal:controller.signal});if(!response.ok)throw Error('API error');const data=await response.json();if(controller.signal.aborted)return;addressStatus.textContent=data.results.length?'Select a matching test property below.':'No match found. Try the street name only or enter a test address manually.';for(const p of data.results){const label=[(p.unit_number?p.unit_number+'/':'')+p.house_number,p.street_name,p.street_type,p.street_suffix,p.suburb,p.postcode].filter(Boolean).join(' ');const b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',()=>{selectedProperty=p;console.log('Selected Council record:',p);addressInput.value=label;addressOptions.replaceChildren();addressStatus.textContent='Council property selected.';addressInput.focus()});addressOptions.append(b)}}catch(e){if(e.name!=='AbortError')addressStatus.textContent='Council lookup unavailable. You can enter a test address manually.'}},350)});
+</script></body></html>

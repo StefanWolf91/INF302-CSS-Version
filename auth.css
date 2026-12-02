@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+:root{font-size:18px;color-scheme:light;--deep:#0b1821;--teal:#143a37;--green:#17483f;--mist:#c8ded0;--paper:#f5f4ef;--amber:#ae5d14}
+html{min-height:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:#172d32;font:1rem/1.6 system-ui,sans-serif;
+background:radial-gradient(ellipse at 85% 95%,#315e52aa,transparent 55%),radial-gradient(ellipse at 10% 0%,#1d5a5055,transparent 50%),linear-gradient(160deg,var(--deep),var(--teal));background-attachment:fixed}
+body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:140px;pointer-events:none;opacity:.35;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 60' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23c8ded0' stroke-width='1.2'%3E%3Cpath d='M0 20Q40 5 80 20T160 20T240 20T320 20'/%3E%3Cpath opacity='.6' d='M0 34Q40 19 80 34T160 34T240 34T320 34'/%3E%3Cpath opacity='.3' d='M0 48Q40 33 80 48T160 48T240 48T320 48'/%3E%3C/g%3E%3C/svg%3E") bottom/100% 100% no-repeat}
+a{color:#18594b}
+button,input{font:inherit}
+button{cursor:pointer;border:1px solid var(--green);border-radius:10px;background:var(--green);color:#fff;padding:12px 22px;font-weight:650;min-height:48px;transition:background-color .2s,box-shadow .2s,filter .2s}
+button.secondary{background:transparent;color:var(--green)}
+button:hover{filter:brightness(.92);box-shadow:0 4px 14px #123e3830}
+button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+[hidden]{display:none!important}
+.mast{display:flex;justify-content:space-between;align-items:center;padding:20px clamp(20px,5vw,80px);color:#fff;position:relative;z-index:1}
+.mast strong{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em;font-size:1.5rem}
+.mast a{color:var(--mist)}
+.wrap{flex:1;width:100%;max-width:580px;margin:clamp(8px,4vw,48px) auto 120px;padding:0 20px;position:relative;z-index:1}
+.card{background:#fff;border-radius:16px;padding:clamp(24px,5vw,48px);box-shadow:0 24px 60px #00000040;border-top:5px solid #7eaa95}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.2rem,6vw,3.2rem);line-height:1.05;letter-spacing:-.05em;margin:0 0 14px;color:var(--deep)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tools button{font-size:.82rem;padding:8px 12px;min-height:44px;border-color:#b7c6bf}
+label{display:block;font-weight:650;margin-top:16px}
+input{width:100%;min-height:52px;border:1px solid #758881;background:#fafbf9;border-radius:9px;padding:10px 14px;color:inherit;transition:border-color .2s,box-shadow .2s}
+input:focus{border-color:var(--green);box-shadow:0 0 0 4px #17483f22}
+small{display:block;margin-top:6px;color:#52635e;font-size:.85rem}
+.password-row{display:flex;gap:8px}
+.password-row input{min-width:0;flex:1}
+.actions{margin-top:24px;padding-top:20px;border-top:1px solid #d5ded7;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.actions button[type=submit]{width:100%}
+.msg{padding:12px 16px;border-left:4px solid var(--green);background:#eef4ef;border-radius:0 8px 8px 0;font-size:.92rem;margin:18px 0 0}
+.msg.error{border-color:#b3261e;background:#fdecea;color:#5c1410}
+.links{margin:16px 0 0;font-size:.92rem}
+dl{margin:20px 0 0;border-top:1px solid #d5ded7}
+dt{font-size:.82rem;font-weight:650;color:#52635e;margin-top:0;padding-top:14px}
+dd{margin:2px 0 0;padding-bottom:14px;border-bottom:1px solid #e4ebe6;font-size:1.05rem}
+.footer-note{text-align:center;padding:16px;font-size:.8rem;color:var(--mist);position:relative;z-index:1}
+body.contrast{background:#000!important}
+body.contrast::after{display:none}
+body.contrast .mast,body.contrast .footer-note,body.contrast .mast a{color:#fff}
+body.contrast .card,body.contrast input,body.contrast .msg{background:#000!important;color:#fff!important;border-color:#fff}
+body.contrast h1,body.contrast small,body.contrast dt{color:#fff}
+body.contrast a{color:#fff}
+body.contrast button{background:#fff;color:#000;border-color:#fff}
+body.contrast :focus-visible{outline-color:#ff0}
+@media(max-width:520px){.password-row{flex-wrap:wrap}.password-row input{flex-basis:65%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

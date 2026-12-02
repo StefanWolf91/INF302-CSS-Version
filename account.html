@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloodReady – Your account</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<header class="mast"><strong>FloodReady / Yeronga</strong><a href="index.html">Back to home</a></header>
+<main class="wrap"><div class="card">
+<div class="tools" role="group" aria-label="Accessibility controls"><button type="button" class="secondary" id="larger" aria-pressed="false">Larger text</button><button type="button" class="secondary" id="contrast" aria-pressed="false">High contrast</button></div>
+<h1>Your account</h1>
+<p id="loading" class="msg" role="status">Loading your details…</p>
+<p id="error" class="msg error" role="alert" hidden></p>
+<dl id="details" hidden></dl>
+<div class="actions"><button type="button" class="secondary" id="logout" hidden>Log out</button></div>
+</div></main>
+<footer class="footer-note">FloodReady Yeronga · University prototype · In a life-threatening emergency call 000.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="supabase-config.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+$('larger').addEventListener('click',()=>{const on=$('larger').getAttribute('aria-pressed')!=='true';$('larger').setAttribute('aria-pressed',String(on));document.documentElement.style.fontSize=on?'22px':'18px'});
+$('contrast').addEventListener('click',()=>{const on=document.body.classList.toggle('contrast');$('contrast').setAttribute('aria-pressed',String(on))});
+
+const labels={mobility:'Mobility or wheelchair assistance',vision:'Assistance with visual information',hearing:'Visual or text-based alerts',communication:'Easy-read information',transport:'Accessible evacuation transport',carer:'Support from a carer or support person'};
+
+function row(dl,term,value){
+  const dt=document.createElement('dt');dt.textContent=term;
+  const dd=document.createElement('dd');dd.textContent=value||'Not provided';
+  dl.append(dt,dd);
+}
+
+(async()=>{
+  const {data:{session}}=await sb.auth.getSession();
+  if(!session){location.href='login.html';return}
+  const {data:p,error}=await sb.from('profiles').select('*').eq('id',session.user.id).single();
+  $('loading').hidden=true;$('logout').hidden=false;
+  if(error||!p){$('error').textContent='We could not load your saved details. '+(error?.message||'');$('error').hidden=false;return}
+  const dl=$('details');
+  row(dl,'Name',p.full_name);
+  row(dl,'Email',session.user.email);
+  row(dl,'Address',p.address);
+  row(dl,'Mobile phone',p.phone);
+  row(dl,'Alerts',[p.email_alerts&&'Email',p.sms_alerts&&'SMS'].filter(Boolean).join(', ')||'None');
+  row(dl,'Support preferences',(p.support_needs||[]).map(k=>labels[k]||k).join(', ')||'None selected');
+  row(dl,'Emergency contact',p.emergency_contact_name?p.emergency_contact_name+' ('+(p.emergency_contact_phone||'no phone')+')':'');
+  dl.hidden=false;
+})();
+
+$('logout').addEventListener('click',async()=>{await sb.auth.signOut();location.href='login.html'});
+</script>
+</body>
+</html>
