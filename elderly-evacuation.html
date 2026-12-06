@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FloodReady Yeronga | Personalised Evacuation Plan</title>
+  <link rel="stylesheet" href="elderly-evacuation.css">
+  <script src="elderly-evacuation.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">FloodReady Yeronga</p>
+      <h1>Personalised Flood Evacuation Plan</h1>
+      <p>Simple guidance for older residents and people who may need additional assistance.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="notice" aria-label="Important safety advice">
+      <strong>Important safety advice:</strong> Follow official evacuation warnings and leave early when advised.
+      Never walk, drive or ride through floodwater. Call <a href="tel:000">000</a> if there is an immediate threat to life.
+    </section>
+
+    <section class="panel" aria-labelledby="plan-heading">
+      <h2 id="plan-heading">1. Choose your assistance requirement</h2>
+      <p>Select the option that best describes your needs, then press the button to display your instructions.</p>
+      <label for="mobility">My mobility or support requirement</label>
+      <select id="mobility">
+        <option value="independent">I can walk independently</option>
+        <option value="walkingAid">I use a walking stick or walking frame</option>
+        <option value="wheelchair">I use a wheelchair</option>
+        <option value="transfer">I need help walking, getting up or transferring</option>
+        <option value="vision">I have low vision or a visual impairment</option>
+        <option value="hearing">I am Deaf or hard of hearing</option>
+        <option value="memory">I have memory, cognitive or communication support needs</option>
+      </select>
+      <button type="button" id="show-plan">Show my personalised instructions</button>
+      <div id="evacuation-result" class="result" aria-live="polite">
+        <p>Your instructions will appear here.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="general-heading">
+      <h2 id="general-heading">2. Steps everyone should take</h2>
+      <ol>
+        <li>Monitor official warnings from Brisbane City Council and the Bureau of Meteorology.</li>
+        <li>Prepare medication, identification, phone, charger, water and essential equipment.</li>
+        <li>Tell a trusted family member, neighbour or support worker about your plan.</li>
+        <li>Arrange transport before roads become flooded.</li>
+        <li>Follow emergency-service directions and travel only by a route confirmed as safe.</li>
+      </ol>
+    </section>
+
+    <section class="panel" aria-labelledby="centres-heading">
+      <h2 id="centres-heading">3. Evacuation centres and local flood information</h2>
+      <p>Only use an evacuation centre after authorities confirm it is open and suitable for your needs. A nearby community hall is not automatically an evacuation centre.</p>
+      <p><a class="link-button" href="https://www.brisbane.qld.gov.au/community-support-and-safety/natural-disasters-and-emergencies/emergency-dashboard" target="_blank" rel="noopener noreferrer">Check Brisbane City Council Emergency Dashboard</a></p>
+      <p><a href="https://fam.brisbane.qld.gov.au/" target="_blank" rel="noopener noreferrer">Check the Brisbane Flood Awareness Map</a></p>
+      <p><a href="https://www.bom.gov.au/" target="_blank" rel="noopener noreferrer">Check Bureau of Meteorology warnings</a></p>
+    </section>
+
+    <section class="panel" aria-labelledby="transport-heading">
+      <h2 id="transport-heading">4. Transport and personal support</h2>
+      <ul>
+        <li>Ask family, a trusted neighbour or your support provider to help you plan transport.</li>
+        <li>If you use a wheelchair, confirm that the vehicle can carry you and your mobility equipment safely.</li>
+        <li>Tell your support person what assistance you need, including help with steps or transfers.</li>
+        <li>Identify a backup support person in case your first contact is unavailable.</li>
+        <li>Do not wait until floodwater reaches your property to arrange transport.</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="contacts-heading">
+      <h2 id="contacts-heading">5. Emergency contacts</h2>
+      <div class="contact-grid">
+        <article class="contact">
+          <h3>Emergency services</h3>
+          <a class="phone" href="tel:000">000</a>
+          <p>Immediate danger or life-threatening emergency.</p>
+        </article>
+        <article class="contact">
+          <h3>Queensland SES</h3>
+          <a class="phone" href="tel:132500">132 500</a>
+          <p>Non-life-threatening flood and storm assistance.</p>
+        </article>
+        <article class="contact">
+          <h3>Brisbane City Council</h3>
+          <a class="phone" href="tel:0734038888">(07) 3403 8888</a>
+          <p>Council information and local services.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="checklist-heading">
+      <h2 id="checklist-heading">6. Emergency bag checklist</h2>
+      <p>Tick each item as you prepare it. Your ticks remain while this page is open.</p>
+      <div class="checklist" id="checklist">
+        <label><input type="checkbox"> Medication and prescriptions</label>
+        <label><input type="checkbox"> Phone, charger and power bank</label>
+        <label><input type="checkbox"> Identification and important documents</label>
+        <label><input type="checkbox"> Drinking water and snacks</label>
+        <label><input type="checkbox"> Walking aid, wheelchair or other mobility equipment</label>
+        <label><input type="checkbox"> Glasses, hearing aids and spare batteries</label>
+        <label><input type="checkbox"> Emergency contact list and written support plan</label>
+        <label><input type="checkbox"> Change of clothes and toiletries</label>
+      </div>
+      <button type="button" class="secondary-button" id="reset-checklist">Clear checklist</button>
+    </section>
+
+    <section class="panel sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">7. Official information sources</h2>
+      <ul>
+        <li><a href="https://www.getready.qld.gov.au/disability/mobility" target="_blank" rel="noopener noreferrer">Get Ready Queensland – Mobility and physical disability preparedness</a></li>
+        <li><a href="https://www.qld.gov.au/emergency/dealing-disasters/evacuation-plan" target="_blank" rel="noopener noreferrer">Queensland Government – Evacuation planning</a></li>
+        <li><a href="https://www.brisbane.qld.gov.au/community-support-and-safety/natural-disasters-and-emergencies/prepare-for-an-emergency" target="_blank" rel="noopener noreferrer">Brisbane City Council – Prepare for an emergency</a></li>
+        <li><a href="https://www.qld.gov.au/emergency/dealing-disasters/evac-centres" target="_blank" rel="noopener noreferrer">Queensland Government – Evacuation centres</a></li>
+      </ul>
+      <p class="small-note">This page provides general preparedness information. It does not provide live warnings, verify an evacuation centre's status, assess an individual's medical needs or calculate a safe route. Follow official instructions.</p>
+    </section>
+  </main>
+
+  <footer><div class="container"><p>FloodReady Yeronga – Personalised Evacuation Assistance</p></div></footer>
+</body>
+</html>
