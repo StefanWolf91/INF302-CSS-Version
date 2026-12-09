@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Community Flood Updates | FloodReady Yeronga</title><link rel="stylesheet" href="community-updates.css"></head>
+<body>
+<header><a class="brand" href="index.html">FloodReady Yeronga</a><nav><a href="index.html">Home</a><a href="elderly-evacuation.html">Evacuation plan</a><a href="community-updates.html">Community updates</a></nav></header>
+<main>
+<section><p class="eyebrow">LOCAL RESIDENT INFORMATION</p><h1>Community Flood Updates</h1><p>Share local observations and read reports from other Yeronga residents.</p></section>
+<aside><strong>Important: community reports are not official warnings.</strong><p>Reports are unverified and may be out of date. Never enter floodwater or drive through flooded roads. For a life-threatening emergency call <strong>000</strong>. Check <a href="https://www.bom.gov.au/" target="_blank" rel="noopener">Bureau of Meteorology</a> and <a href="https://www.brisbane.qld.gov.au/" target="_blank" rel="noopener">Brisbane City Council</a>.</p></aside>
+<section class="panel"><h2>Share a local update</h2><p class="muted">Do not publish home addresses, phone numbers, medical details or another person's private information.</p>
+<form id="updateForm">
+<label for="category">Type of update</label><select id="category" required><option value="">Choose a category</option><option>Rising water</option><option>Road condition</option><option>Evacuation information</option><option>Help requested</option><option>General update</option></select>
+<label for="location">General location in Yeronga</label><input id="location" maxlength="80" placeholder="e.g. near The Corso" required>
+<label for="message">Your update</label><textarea id="message" rows="4" maxlength="500" placeholder="Describe what you observed. Do not put yourself at risk." required></textarea>
+<div class="trap"><label for="website">Leave empty</label><input id="website" autocomplete="off" tabindex="-1"></div>
+<div class="form-footer"><small>Maximum 500 characters. Posts are public to page visitors.</small><button id="submitButton">Post update</button></div><p id="formStatus" role="status"></p></form></section>
+<section><div class="heading"><div><h2>Recent community reports</h2><p class="muted">Newest first. Refresh to check for new posts.</p></div><label>Filter<select id="filterCategory"><option>All</option><option>Rising water</option><option>Road condition</option><option>Evacuation information</option><option>Help requested</option><option>General update</option></select></label></div>
+<button id="refreshButton" type="button" class="secondary">Refresh reports</button><div id="updatesList" aria-live="polite">Loading reports…</div></section>
+</main><footer>FloodReady Yeronga student project · Community reports are not verified emergency information.</footer>
+<script src="community-updates.js"></script></body></html>
